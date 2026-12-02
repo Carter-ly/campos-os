@@ -1,0 +1,21 @@
+/* 平板端适配：768px – 1023px。侧栏显示图标 + 文字 + 数量，可折叠。 */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .sidebar { flex: 0 0 200px; width: 200px; padding: 14px 10px; }
+  .nav-item { padding: 9px 10px; }
+  .content { padding: 16px 18px 44px; }
+  .home-cols { grid-template-columns: 1fr; }
+  .stat-cards { grid-template-columns: repeat(2, 1fr); }
+  .title-wrap h2 { font-size: 19px; }
+
+  /* 折叠时同样收为仅图标 */
+  .layout.collapsed .sidebar { flex: 0 0 64px; width: 64px; padding: 14px 8px; }
+  .layout.collapsed .brand-txt,
+  .layout.collapsed .brand .logo,
+  .layout.collapsed .nav-item .nm,
+  .layout.collapsed .nav-item .badge,
+  .layout.collapsed .nav-sep,
+  .layout.collapsed .side-user { display: none; }
+
+}
